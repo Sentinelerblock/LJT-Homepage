@@ -13,6 +13,9 @@ Recommended citation: {{ include.citation }}<br />
 {% if include.bibtexurl %}
 {% capture block %}{{ block }}<a href="{{ include.bibtexurl }}">Download BibTeX</a> | {% endcapture %}
 {% endif %}
+{% if include.codeurl %}
+{% capture block %}{{ block }}<a href="{{ include.codeurl }}">Code</a> | {% endcapture %}
+{% endif %}
 <!-- If we have a block, display it after removing the pipe -->
 {% if block.size > 0 %}
 {% assign length = block.size | minus: 3 %}
